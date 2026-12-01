@@ -1,0 +1,8 @@
+This is the room i found in PicoCTF.
+this room is accessed by entering the challenge using netcat.
+Hit the line code into the terminal and answer few questions and your done!!
+it later gives you the flag to finish the room.
+
+The main lesson this room tells us is that always double check your wrk even if it sounds accurate, no matter who or what gave it.
+
+The End
