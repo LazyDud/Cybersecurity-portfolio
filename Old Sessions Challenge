@@ -1,0 +1,12 @@
+In this challenge we are faced with a login page.
+This login page doesn't show "Username already exists" so it has some protection to it.
+So i registered nomally and i noticed someone commenting I found something in /sessions so naturally i checked the /sessions by typing it in the address bar and reached the sessions page.
+Here i found the sessions code to the admin login. The main flaw that this challenge site hgas is that the login page requires only one time login and then auto logs in the next time you login.
+So the session of the admin is present here, so the admin must've closed the browser rather than logging it out and then closing the tab leading to this. Since the session of the admin isn't logged out the server 
+thinks that its the admin logging in through the session.
+Copy the session code and then paste it in the coockie session in the applications under the inspect tab normally found by pressing F12.
+Navigate to Applications and then search for cookies.... Then we get the cookie session for our current login.
+Copy the admin session cookie and paste it in your session cookie.
+Refresh the website and you will be logged in as the admin, completing the challenge
+
+The End
